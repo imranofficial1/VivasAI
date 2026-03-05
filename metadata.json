@@ -1,0 +1,8 @@
+{
+  "name": "Team AI - Advanced Crop Intelligence",
+  "description": "Professional-grade agricultural surveillance and crop health monitoring system with advanced analytics and expert remedies.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
